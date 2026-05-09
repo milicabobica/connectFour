@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="GameTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-09T20:10:37.459Z" hostname="DESKTOP-CCROQA3" time="0.0">
+  <properties/>
+  <testcase name="diagonal_win_down_right[js, browser, ChromeHeadless148.0.0.0, Windows10]" classname="GameTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
